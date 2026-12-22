@@ -1,5 +1,7 @@
 # PDFtoMarkdown.ai — MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-happywpco-pdftomarkdown-mcp-c3127b83/badge.svg)](https://www.tensorblock.co/mcp/servers/github-happywpco-pdftomarkdown-mcp-c3127b83)
+
 [![npm](https://img.shields.io/npm/v/@happywp/pdftomarkdown-mcp.svg)](https://www.npmjs.com/package/@happywp/pdftomarkdown-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-clay.svg)](./LICENSE)
 
